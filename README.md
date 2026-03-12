@@ -83,7 +83,7 @@ I'm a **BSc. CSIT student** and passionate **DevOps & Cybersecurity enthusiast**
         <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
       </p>
       <p align="center">
-        <a href="https://github.com/cenozex/server-performance-stats">
+        <a href="https://github.com/cenozex/Server-Perfomance-Stats">
           <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
@@ -95,10 +95,9 @@ I'm a **BSc. CSIT student** and passionate **DevOps & Cybersecurity enthusiast**
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="https://github.com/cenozex/simple-monitoring-tool">
+        <a href="https://github.com/cenozex/Simple-Monitoring-Tool">
           <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
@@ -111,12 +110,10 @@ I'm a **BSc. CSIT student** and passionate **DevOps & Cybersecurity enthusiast**
         An automated alerting system that detects booking failures in real-time and notifies the team instantly — reducing downtime and improving reliability.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
+        
       </p>
       <p align="center">
-        <a href="https://github.com/cenozex/booking-failure-alert">
+        <a href="https://github.com/cenozex/Booking-Failure-Alert-System">
           <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
