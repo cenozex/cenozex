@@ -31,7 +31,7 @@ I'm a **B.Sc. CSIT student** and **Backend Developer** based in Kathmandu, Nepal
 - ⚡ Cut query latency by **15%** on a recent API through schema and query work
 - 🌱 Learning **Kubernetes**, **infrastructure as code**, and **deeper cloud architecture**
 - 🌐 Portfolio: **[saugatsiwakoti.info.np](https://saugatsiwakoti.info.np)**
-- 📧 Reach me: **[saugatsiwakotiwork@gmail.com](mailto:saugatsiwakotiwork@gmail.com)**
+- 📧 Reach me: **[saugatsiwakotiwork@gmail.com](mailto:saugatsiwakotiwork@gmail.com)** or **[saugat@kritimtechnologies.com](mailto:saugat@kritimtechnologies.com)**
 
 ---
 
