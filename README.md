@@ -17,7 +17,7 @@ root@saugat-sys:~$ whoami
 > B.Sc. CSIT @ Texas International College (Tribhuvan University)
 > Focus: scalable backend architecture, API design, production hosting
 > Location: Kathmandu, Nepal 🇳🇵
-> Status: Open for junior backend roles & internships
+> Status: Currently working and learning side by side
 ```
 
 ---
@@ -208,7 +208,7 @@ I'm a **B.Sc. CSIT student** and **Backend Developer** based in Kathmandu, Nepal
 <br/>
 
 <div align="center">
-  <sub><b>Open for junior backend roles, internships, and project collaboration.</b><br/>Response usually within 24 hours.</sub>
+  <sub><b>Open for advices, ideas and project collaboration.</b><br/>Response usually within 24 hours.</sub>
 </div>
 
 <br/>
